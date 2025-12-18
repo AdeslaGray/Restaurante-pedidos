@@ -19,4 +19,4 @@ npm start
 - Móvil: npm run android o npm run ios
 
 ## Tecnologías
-React Native, Expo Router, Firebase, JavaScript/TypeScript
+React Native, Expo Router,/TypeScript
